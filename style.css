@@ -1,0 +1,107 @@
+/* Configurações Gerais de Acessibilidade */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fonte sem serifa para facilitar a leitura */
+    background-color: #2b1055; /* Roxo escuro para alto contraste */
+    color: #ffffff; /* Texto branco */
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #4a1c96; /* Roxo principal */
+    color: #ffe600; /* Amarelo vibrante */
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    border-bottom: 4px solid #ffe600;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.escola {
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+/* Banner / Imagem */
+.banner {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.banner img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 3px solid #ffe600;
+}
+
+/* Seções Principais */
+section {
+    background-color: #3b1675; /* Roxo intermediário */
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-left: 6px solid #ffe600;
+}
+
+h2 {
+    color: #ffe600;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+h3 {
+    color: #ffe600;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+/* Glossário */
+.glossario dt {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.glossario dd {
+    margin-left: 15px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+/* Links acessíveis */
+a {
+    color: #ffe600;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ffffff;
+    background-color: #4a1c96;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #dddddd;
+}
